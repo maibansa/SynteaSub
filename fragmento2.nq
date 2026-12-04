@@ -1,0 +1,1086 @@
+<http://snomed.info/id/102957003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/404684003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/104435004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/83033005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/105590001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/105794008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/303607000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/106221001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/441742003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/107658001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/49755003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/108224003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/108369006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/400177003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/113257007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/113276009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/122865005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/113276009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/281501002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/113276009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/786857006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/113276009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/818993005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/113343008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91723000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/115665000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/420134006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/115665000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/47708004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/115668003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/105590001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/115669006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/105590001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1157179001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/123848005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/116566001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/417174002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1172989009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/12921003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1172989009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/818986006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/117590005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1157179001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/117590005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1193601008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/117590005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/385383008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/117590005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/61942001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118233009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/404684003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118679007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1187376008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/280432007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118956008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/123037004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118969007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/20139000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118969007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91690000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118970008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113257007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118970008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91690000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119198002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91717005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119198002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91724006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119199005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/39607008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119199005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91717005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119210004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/49596003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119210004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91717005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119214008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/14742008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119234009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/21483005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119253004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/774007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119262002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/117590005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119262002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91717005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119339001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/123038009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1193601008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113343008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1193638008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/25087005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1193638008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/714488006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222584008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/260245000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222592004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222584008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222593009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222584008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222594003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222584008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222805004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222592004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222805004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222593009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222805004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222594003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122548005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/86273004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122865005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/709519000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122869004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/386053000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1230106003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/256906008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1230106003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/74947009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/123037004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/123038009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1231522001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/69548008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/123848005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91159003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/123848005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91690000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/123850002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/69536005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1240414004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/108369006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/125671007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/76555007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/125676002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/48176007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12738006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/128319008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12738006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/389079005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127783003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/23426006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127856007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/396328009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127856007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/52530000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127856007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/714488006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127856007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/87784001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127960009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/123850002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127960009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/34201000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128262006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/38866009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128263001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/38866009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128319008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/123850002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128319008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/699590003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1285733009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/245424001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128613002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128613002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91175000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12895002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/34431008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12895002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/51998003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1290882004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243796009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12921003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/609617007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12921003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/816092008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129264002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129265001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129264002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129266000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129284003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129264002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129303008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129264002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129304002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129306000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129306000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129284003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129306000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129303008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129314006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/257915005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129325002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129264002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129425003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129325002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129428001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/363675004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129433002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/302199004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129445006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129325002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1331947007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/278110001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14242009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/127960009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14242009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/25342003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14242009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/414781009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14318007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/118679007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14734007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14742008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113276009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14742008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/372198002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15081005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/52052004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15081005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91251008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1571000087109> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15886004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/161615003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243796009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/171231001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/312851005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/182777000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/239516002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/184216000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/307851007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185345009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/308335008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185347001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/308335008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185349003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/308335008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/195967001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/20135006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/20139000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/21483005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1193638008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225130001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225132009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225132009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225351009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225365006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225355000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225365006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225360001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225365006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225365006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243120004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229064008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91251008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229065009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/229064008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229065009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/51998003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229298005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/12895002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229298005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64299003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/22943007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/38866009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/233678006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/195967001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/23426006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/122869004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/239516002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243120004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24079001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/43116000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24099007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1230106003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24099007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/57795002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243120004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243132000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243796009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243951005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1187376008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/245424001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/119214008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24623002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/25087005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/251007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/422614002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/25342003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/119253004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/25342003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/119262002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/254837009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/255227004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/288524001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/255398004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/767023003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/256906008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/115668003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/257915005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129303008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/258224005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/261612004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/258228008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/261612004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260245000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260769002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/105590001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260787004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/261612004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/272396007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/262202000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/363675004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/268511007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/182777000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/268547008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/312851005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/270913004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/399210005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272099008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272103003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/272099008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272181003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/49062001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272396007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/274031008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/79764004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/275908000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/268511007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/275978004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/15886004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/276239002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243120004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/277302009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/272099008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/277367001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/277302009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/278110001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/360037004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/278292003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/302204005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/278292003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/360037004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/27832009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362937008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/27832009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/699593001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/280432007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/72410000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281088000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/122865005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281088000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/609617007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281233007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/22943007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281233007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/281827007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281467004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/281233007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281467004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/699593001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281501002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/49596003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281501002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/818986006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281586009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281827007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/118970008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/282032007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/307142001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/282032007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/703763000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/282260003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/284009009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/288524001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/272103003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/288524001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/303102005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/288529006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/288532009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/288529006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/2969000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91723000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/297279009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416608005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/298116000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129425003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/298116000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129445006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/30217000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/57697001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/302193003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129264002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/302199004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/302199004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/419656003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/302204005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/302193003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/303102005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/281586009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/303607000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/272181003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/303626008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/63653004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305056002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/14734007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305335007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/305056002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305349003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/305335007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/306687008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/14742008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/306687008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/826984001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/307142001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/272103003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/307142001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/303102005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/307851007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/419891008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/308335008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/308489006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/303102005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/308489006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/719982003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/310787001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/31094006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/119199005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312413002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/105590001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312415009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/441900009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312851005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/20135006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/313287004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/102957003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/321667001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/20139000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/32457005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/33463005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/32457005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/413674002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/32485007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/305335007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/32655009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/251007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/33463005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/115669006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34201000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/774007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34201000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/87784001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34402009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1285733009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34402009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/281088000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34402009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/306687008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34431008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/53950000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34431008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91251008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/360037004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/360152008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/360156006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/363675004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/362937008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113343008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/362981000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363346000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363406005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363675004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/277367001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/36692007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/410514004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/36850000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/107658001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/372198002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/119210004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/372198002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/5668004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/372221008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/31094006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/37270008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/105794008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/37782003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/52988006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/384758001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/282260003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385383008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/774007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385656004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/410523001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385658003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/385656004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385989002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/276239002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/386053000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/387713003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/38866009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/52530000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/389079005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113343008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/389079005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/119234009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/395142003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/386053000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39607008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/27832009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39607008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/699594007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39607008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/714323000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39607008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/82094008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/396328009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/48075008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/399210005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39937001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113343008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39937001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/127856007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39937001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/400199006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39937001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/707861009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/400141005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/20139000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/400177003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416939005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/400199006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/40275004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/404684003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/406121007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/123850002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/406162001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225355000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/406162001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/275908000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/40768004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/422614002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409023009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225351009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409073007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409708007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/281467004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409708007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/69608005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409774005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/49755003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410510008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/288529006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410511007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/410510008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410513005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/410511007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410514004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/288529006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410515003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/36692007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410523001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/288532009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410604004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/419358007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410942007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/105590001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/41175001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/312415009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/41329004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416939005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/413674002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/260769002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/413674002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91720002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/4147007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/52988006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/414781009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/707862002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/414781009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/85756007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416152001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416319003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416319003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/52530000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416550000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416152001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416550000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416775004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416608005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416775004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/52530000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416939005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/30217000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416939005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/4147007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/417174002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/767844004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/417437006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416152001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/419358007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/125676002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/419656003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129264002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/419891008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/420134006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/404684003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/420473002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/22943007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/422614002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/51185008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/424124008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/288524001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/424589009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/385989002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/425689005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/129264002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/426990007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/57485005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/428251008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/161615003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/43116000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/441742003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/404684003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/441900009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/312413002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/442083009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/123037004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/447081004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/447694001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/447694001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/284009009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/450717007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/406121007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/472963003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/308489006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/472964009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/472963003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/472964009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/769247005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47693006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47708004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/106221001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/48075008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/48176007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/49062001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/260787004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/49158009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/87241003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/49596003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113343008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/49596003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/86762007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/49755003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/118956008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/50849002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/305349003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/50849002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/32485007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51185008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416550000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51185008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/417437006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51185008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/67734004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51289009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/86762007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51872008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/422614002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51998003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91251008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/52052004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/276239002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/52530000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91723000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/52988006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/49755003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/53950000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/54550000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/14318007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/54550000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/270913004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/55214000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/119198002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/55214000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/72674008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/56251003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243132000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/56265001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/5668004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/122865005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/5668004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/63337009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/5668004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/818982008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57485005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/53950000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57645008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57697001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/49755003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57795002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/312415009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/58332002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/84635008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/59614000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/404684003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/6064005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/284009009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/609328004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/420134006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/609617007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/63337009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/61942001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/450717007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/63337009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416775004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/63337009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/420473002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/63337009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/69548008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/63653004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/272181003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/64299003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/276239002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/64572001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/404684003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/65363002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/66754008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/245424001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/67734004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/70104002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/67734004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/816094009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/68496003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/69536005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/774007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/69548008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/128263001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/69608005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243951005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699589007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91723000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699590003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/699589007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699593001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/51185008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699593001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91829005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699594007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/699593001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699728000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/406162001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/70104002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/128262006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/703763000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/705509004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/303626008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/705509004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/37270008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/707861009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/707862002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/707862002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/708041002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/107658001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/708041002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/52988006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/708409001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/56251003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/708528005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/107658001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/709519000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/51289009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710081004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/424589009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710818004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/297279009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/711282006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225360001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/713197008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/71388002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/714323000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113343008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/714323000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/118969007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/714488006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/71854001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1285733009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/719982003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/72410000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/310787001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/72410000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/699593001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/72674008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/372221008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73056007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/51872008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73056007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/76752008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/734163000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/184216000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/736283006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/737427001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/737427001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/734163000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73761001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/74400008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/74947009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/115669006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76164006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/86273004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76555007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/37782003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76555007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/708041002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/767023003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/282032007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76752008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113343008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76752008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/32655009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/767844004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/41175001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/769247005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/308489006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/769258001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/472963003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/774007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/70104002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/786857006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/86762007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/79764004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80146002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80248007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/40768004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80248007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/76752008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80266002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/12921003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80891009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/27832009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80891009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/409708007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/816092008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1231522001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/816092008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/63337009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/816092008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/818982008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/816094009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/420473002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818982008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/420473002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818983003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416550000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818983003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/63337009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818983003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/818982008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818986006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/818983003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818986006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91829005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818993005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362937008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818993005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/818986006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/82094008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/321667001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/82094008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/400141005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/826984001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1172989009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/826984001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/80266002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/83033005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/386053000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/84635008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/409073007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/85756007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91723000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86013001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/108224003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86013001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/308335008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86273004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86762007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91689009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87241003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/36850000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87433001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87612001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/256906008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87612001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/32457005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87784001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/85756007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/89187006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/321667001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/89187006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91830000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/90412006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/705509004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/90734009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/288524001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91159003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/57645008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91175000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/313287004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91251008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/409023009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91689009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91723000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91690000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/714488006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91717005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/113343008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91720002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/105590001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91723000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/442083009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91724006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/714323000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91724006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/82094008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91829005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/22943007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91829005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/699590003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91830000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/2969000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/95281009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/56265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/104435004> <http://snomed.info/id/116686009> <http://snomed.info/id/119339001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/104435004> <http://snomed.info/id/246093002> <http://snomed.info/id/87612001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/104435004> <http://snomed.info/id/260686004> <http://snomed.info/id/129266000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/104435004> <http://snomed.info/id/363702006> <http://snomed.info/id/59614000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/104435004> <http://snomed.info/id/363703001> <http://snomed.info/id/360156006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/108224003> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/108224003> <http://snomed.info/id/363703001> <http://snomed.info/id/129428001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118679007> <http://snomed.info/id/363704007> <http://snomed.info/id/21483005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122548005> <http://snomed.info/id/260686004> <http://snomed.info/id/129314006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122548005> <http://snomed.info/id/405813007> <http://snomed.info/id/76752008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122869004> <http://snomed.info/id/260686004> <http://snomed.info/id/129266000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128613002> <http://snomed.info/id/363698007> <http://snomed.info/id/12738006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1290882004> <http://snomed.info/id/246090004> <http://snomed.info/id/91175000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1290882004> <http://snomed.info/id/408729009> <http://snomed.info/id/410515003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1290882004> <http://snomed.info/id/408731000> <http://snomed.info/id/410513005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1290882004> <http://snomed.info/id/408732007> <http://snomed.info/id/410604004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15081005> <http://snomed.info/id/363704007> <http://snomed.info/id/20139000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1571000087109> <http://snomed.info/id/260686004> <http://snomed.info/id/278292003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1571000087109> <http://snomed.info/id/405813007> <http://snomed.info/id/73056007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1571000087109> <http://snomed.info/id/405813007> <http://snomed.info/id/80248007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15886004> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15886004> <http://snomed.info/id/363702006> <http://snomed.info/id/363346000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15886004> <http://snomed.info/id/363703001> <http://snomed.info/id/360156006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/161615003> <http://snomed.info/id/363589002> <http://snomed.info/id/387713003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/161615003> <http://snomed.info/id/408730004> <http://snomed.info/id/385658003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/161615003> <http://snomed.info/id/408731000> <http://snomed.info/id/410513005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/161615003> <http://snomed.info/id/408732007> <http://snomed.info/id/410604004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/171231001> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/171231001> <http://snomed.info/id/363702006> <http://snomed.info/id/195967001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/171231001> <http://snomed.info/id/363703001> <http://snomed.info/id/360156006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/182777000> <http://snomed.info/id/260686004> <http://snomed.info/id/360152008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/195967001> <http://snomed.info/id/363698007> <http://snomed.info/id/89187006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/20135006> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/20135006> <http://snomed.info/id/363703001> <http://snomed.info/id/360156006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225130001> <http://snomed.info/id/260686004> <http://snomed.info/id/129425003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225130001> <http://snomed.info/id/405814001> <http://snomed.info/id/39937001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225132009> <http://snomed.info/id/260686004> <http://snomed.info/id/298116000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225132009> <http://snomed.info/id/363701004> <http://snomed.info/id/410942007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225132009> <http://snomed.info/id/405814001> <http://snomed.info/id/39937001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225132009> <http://snomed.info/id/410675002> <http://snomed.info/id/6064005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225360001> <http://snomed.info/id/405813007> <http://snomed.info/id/39937001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/233678006> <http://snomed.info/id/246454002> <http://snomed.info/id/255398004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/233678006> <http://snomed.info/id/363698007> <http://snomed.info/id/89187006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24079001> <http://snomed.info/id/116676008> <http://snomed.info/id/409774005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24079001> <http://snomed.info/id/363698007> <http://snomed.info/id/39937001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24079001> <http://snomed.info/id/47429007> <http://snomed.info/id/115665000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243132000> <http://snomed.info/id/260686004> <http://snomed.info/id/129445006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243132000> <http://snomed.info/id/363701004> <http://snomed.info/id/410942007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243132000> <http://snomed.info/id/405814001> <http://snomed.info/id/20139000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243132000> <http://snomed.info/id/410675002> <http://snomed.info/id/447694001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24623002> <http://snomed.info/id/260686004> <http://snomed.info/id/1331947007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24623002> <http://snomed.info/id/363703001> <http://snomed.info/id/360156006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24623002> <http://snomed.info/id/405813007> <http://snomed.info/id/76752008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/254837009> <http://snomed.info/id/116676008> <http://snomed.info/id/1240414004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/254837009> <http://snomed.info/id/363698007> <http://snomed.info/id/76752008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/268547008> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/268547008> <http://snomed.info/id/363702006> <http://snomed.info/id/254837009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/268547008> <http://snomed.info/id/363703001> <http://snomed.info/id/360156006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/274031008> <http://snomed.info/id/260686004> <http://snomed.info/id/129304002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/274031008> <http://snomed.info/id/363700003> <http://snomed.info/id/41329004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/274031008> <http://snomed.info/id/405813007> <http://snomed.info/id/34402009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/275978004> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/275978004> <http://snomed.info/id/363702006> <http://snomed.info/id/363406005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/275978004> <http://snomed.info/id/363703001> <http://snomed.info/id/360156006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/282260003> <http://snomed.info/id/363702006> <http://snomed.info/id/118233009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/297279009> <http://snomed.info/id/260686004> <http://snomed.info/id/129445006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/297279009> <http://snomed.info/id/363701004> <http://snomed.info/id/116566001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312851005> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312851005> <http://snomed.info/id/363702006> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312851005> <http://snomed.info/id/363703001> <http://snomed.info/id/360156006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/313287004> <http://snomed.info/id/363698007> <http://snomed.info/id/25087005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34431008> <http://snomed.info/id/363704007> <http://snomed.info/id/20139000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/386053000> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/395142003> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/395142003> <http://snomed.info/id/363702006> <http://snomed.info/id/609328004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/399210005> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/399210005> <http://snomed.info/id/405813007> <http://snomed.info/id/25087005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/40275004> <http://snomed.info/id/116676008> <http://snomed.info/id/409774005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/40275004> <http://snomed.info/id/363698007> <http://snomed.info/id/39937001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/40275004> <http://snomed.info/id/370135005> <http://snomed.info/id/769258001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409073007> <http://snomed.info/id/260686004> <http://snomed.info/id/425689005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416608005> <http://snomed.info/id/260686004> <http://snomed.info/id/129445006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416608005> <http://snomed.info/id/363701004> <http://snomed.info/id/410942007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416608005> <http://snomed.info/id/363703001> <http://snomed.info/id/262202000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/428251008> <http://snomed.info/id/363589002> <http://snomed.info/id/80146002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/428251008> <http://snomed.info/id/408730004> <http://snomed.info/id/385658003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/428251008> <http://snomed.info/id/408731000> <http://snomed.info/id/410513005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/428251008> <http://snomed.info/id/408732007> <http://snomed.info/id/410604004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/43116000> <http://snomed.info/id/116676008> <http://snomed.info/id/409774005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/43116000> <http://snomed.info/id/363698007> <http://snomed.info/id/39937001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47693006> <http://snomed.info/id/116676008> <http://snomed.info/id/125671007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47693006> <http://snomed.info/id/363698007> <http://snomed.info/id/66754008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/53950000> <http://snomed.info/id/363704007> <http://snomed.info/id/20139000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/54550000> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/54550000> <http://snomed.info/id/405813007> <http://snomed.info/id/21483005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/56265001> <http://snomed.info/id/363698007> <http://snomed.info/id/80891009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57485005> <http://snomed.info/id/260686004> <http://snomed.info/id/129445006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57485005> <http://snomed.info/id/363701004> <http://snomed.info/id/24099007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57485005> <http://snomed.info/id/405814001> <http://snomed.info/id/20139000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/58332002> <http://snomed.info/id/260686004> <http://snomed.info/id/425689005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/58332002> <http://snomed.info/id/363702006> <http://snomed.info/id/609328004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/609328004> <http://snomed.info/id/719722006> <http://snomed.info/id/472964009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/65363002> <http://snomed.info/id/116676008> <http://snomed.info/id/409774005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/65363002> <http://snomed.info/id/363698007> <http://snomed.info/id/14242009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/68496003> <http://snomed.info/id/116676008> <http://snomed.info/id/41329004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/68496003> <http://snomed.info/id/363698007> <http://snomed.info/id/71854001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710818004> <http://snomed.info/id/260686004> <http://snomed.info/id/129445006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710818004> <http://snomed.info/id/363701004> <http://snomed.info/id/116566001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710818004> <http://snomed.info/id/405814001> <http://snomed.info/id/20139000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710818004> <http://snomed.info/id/410675002> <http://snomed.info/id/447081004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/713197008> <http://snomed.info/id/116676008> <http://snomed.info/id/41329004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/713197008> <http://snomed.info/id/263502005> <http://snomed.info/id/255227004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/713197008> <http://snomed.info/id/363698007> <http://snomed.info/id/34402009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73761001> <http://snomed.info/id/260686004> <http://snomed.info/id/129433002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73761001> <http://snomed.info/id/405813007> <http://snomed.info/id/71854001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73761001> <http://snomed.info/id/424226004> <http://snomed.info/id/90412006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/74400008> <http://snomed.info/id/116676008> <http://snomed.info/id/409774005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/74400008> <http://snomed.info/id/363698007> <http://snomed.info/id/66754008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76164006> <http://snomed.info/id/260686004> <http://snomed.info/id/129314006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76164006> <http://snomed.info/id/405813007> <http://snomed.info/id/71854001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/79764004> <http://snomed.info/id/260686004> <http://snomed.info/id/129304002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/79764004> <http://snomed.info/id/363700003> <http://snomed.info/id/52988006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/79764004> <http://snomed.info/id/405813007> <http://snomed.info/id/34402009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80146002> <http://snomed.info/id/260686004> <http://snomed.info/id/129304002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80146002> <http://snomed.info/id/405813007> <http://snomed.info/id/66754008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/83033005> <http://snomed.info/id/116686009> <http://snomed.info/id/119339001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/83033005> <http://snomed.info/id/260686004> <http://snomed.info/id/129265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/84635008> <http://snomed.info/id/260686004> <http://snomed.info/id/425689005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86273004> <http://snomed.info/id/260686004> <http://snomed.info/id/129314006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87433001> <http://snomed.info/id/116676008> <http://snomed.info/id/49158009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87433001> <http://snomed.info/id/116676008> <http://snomed.info/id/708528005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87433001> <http://snomed.info/id/263502005> <http://snomed.info/id/90734009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87433001> <http://snomed.info/id/363698007> <http://snomed.info/id/39607008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87433001> <http://snomed.info/id/363698007> <http://snomed.info/id/55214000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91175000> <http://snomed.info/id/363698007> <http://snomed.info/id/12738006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/95281009> <http://snomed.info/id/263502005> <http://snomed.info/id/424124008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/116676008> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/116686009> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/246090004> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/246093002> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/246454002> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260686004> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/263502005> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363589002> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363698007> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363700003> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/405816004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363701004> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363702006> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363703001> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363704007> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/370135005> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/405813007> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/363704007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/405814001> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/363704007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/405815000> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/405816004> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/408729009> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/408730004> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/408731000> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/408732007> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410675002> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/424226004> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/405815000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47429007> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/719722006> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://snomed.info/id/762705008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/102957003> <http://www.w3.org/2000/01/rdf-schema#label> "Neurological finding (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/104435004> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for occult blood in feces (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/105590001> <http://www.w3.org/2000/01/rdf-schema#label> "Substance (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/105794008> <http://www.w3.org/2000/01/rdf-schema#label> "Scope/camera, device (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/106221001> <http://www.w3.org/2000/01/rdf-schema#label> "Genetic finding (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/107658001> <http://www.w3.org/2000/01/rdf-schema#label> "Mechanical abnormality (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/108224003> <http://www.w3.org/2000/01/rdf-schema#label> "Preventive patient evaluation (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/108369006> <http://www.w3.org/2000/01/rdf-schema#label> "Neoplasm (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/113257007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of cardiovascular system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/113276009> <http://www.w3.org/2000/01/rdf-schema#label> "Intestinal structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/113343008> <http://www.w3.org/2000/01/rdf-schema#label> "Body organ structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/115665000> <http://www.w3.org/2000/01/rdf-schema#label> "Atopy (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/115668003> <http://www.w3.org/2000/01/rdf-schema#label> "Biological substance (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/115669006> <http://www.w3.org/2000/01/rdf-schema#label> "Substance categorized by physical state (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1157179001> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of peripheral auditory system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/116566001> <http://www.w3.org/2000/01/rdf-schema#label> "Steroid (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/116676008> <http://www.w3.org/2000/01/rdf-schema#label> "Associated morphology (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/116686009> <http://www.w3.org/2000/01/rdf-schema#label> "Has specimen (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1172989009> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of cavity and/or content of pelvis (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/117590005> <http://www.w3.org/2000/01/rdf-schema#label> "Ear structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118233009> <http://www.w3.org/2000/01/rdf-schema#label> "Finding of activity of daily living (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118679007> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure on central nervous system (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1187376008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of inferior mediastinum (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118956008> <http://www.w3.org/2000/01/rdf-schema#label> "Body structure, altered from its original anatomical structure (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118969007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of respiratory system subdivision (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118970008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of cardiovascular system subdivision (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119198002> <http://www.w3.org/2000/01/rdf-schema#label> "Tracheobronchial tree part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119199005> <http://www.w3.org/2000/01/rdf-schema#label> "Lung part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119210004> <http://www.w3.org/2000/01/rdf-schema#label> "Digestive organ part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119214008> <http://www.w3.org/2000/01/rdf-schema#label> "Large intestine part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119234009> <http://www.w3.org/2000/01/rdf-schema#label> "Central nervous system part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119253004> <http://www.w3.org/2000/01/rdf-schema#label> "Upper aerodigestive tract structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119262002> <http://www.w3.org/2000/01/rdf-schema#label> "Ear part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/119339001> <http://www.w3.org/2000/01/rdf-schema#label> "Stool specimen (specimen)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1193601008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of sensory organ (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1193638008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of subdivision of nervous system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222584008> <http://www.w3.org/2000/01/rdf-schema#label> "American Joint Committee on Cancer allowable value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222592004> <http://www.w3.org/2000/01/rdf-schema#label> "American Joint Committee on Cancer clinical stage group allowable value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222593009> <http://www.w3.org/2000/01/rdf-schema#label> "American Joint Committee on Cancer pathological stage group allowable value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222594003> <http://www.w3.org/2000/01/rdf-schema#label> "American Joint Committee on Cancer yp stage group allowable value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222805004> <http://www.w3.org/2000/01/rdf-schema#label> "American Joint Committee on Cancer stage IIIB (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122548005> <http://www.w3.org/2000/01/rdf-schema#label> "Biopsy of breast (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122865005> <http://www.w3.org/2000/01/rdf-schema#label> "Gastrointestinal tract structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122869004> <http://www.w3.org/2000/01/rdf-schema#label> "Measurement procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1230106003> <http://www.w3.org/2000/01/rdf-schema#label> "Blood gas (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/123037004> <http://www.w3.org/2000/01/rdf-schema#label> "Body structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/123038009> <http://www.w3.org/2000/01/rdf-schema#label> "Specimen (specimen)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1231522001> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of pelvic cross-sectional segment of trunk and/or lower limb (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/123848005> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of auditory system subdivision (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/123850002> <http://www.w3.org/2000/01/rdf-schema#label> "Head part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1240414004> <http://www.w3.org/2000/01/rdf-schema#label> "Malignant neoplasm (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/125671007> <http://www.w3.org/2000/01/rdf-schema#label> "Rupture (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/125676002> <http://www.w3.org/2000/01/rdf-schema#label> "Person (person)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12738006> <http://www.w3.org/2000/01/rdf-schema#label> "Brain structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127783003> <http://www.w3.org/2000/01/rdf-schema#label> "Spirometry (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127856007> <http://www.w3.org/2000/01/rdf-schema#label> "Skin and/or subcutaneous tissue structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127960009> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of soft tissue of head (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128262006> <http://www.w3.org/2000/01/rdf-schema#label> "Upper body structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128263001> <http://www.w3.org/2000/01/rdf-schema#label> "Lower body structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128319008> <http://www.w3.org/2000/01/rdf-schema#label> "Intracranial structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1285733009> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of cecum and/or colon and/or rectum (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128613002> <http://www.w3.org/2000/01/rdf-schema#label> "Seizure disorder (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12895002> <http://www.w3.org/2000/01/rdf-schema#label> "Physiotherapeutic breathing exercise (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1290882004> <http://www.w3.org/2000/01/rdf-schema#label> "History of seizure (situation)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12921003> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of pelvis (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129264002> <http://www.w3.org/2000/01/rdf-schema#label> "Action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129265001> <http://www.w3.org/2000/01/rdf-schema#label> "Evaluation - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129266000> <http://www.w3.org/2000/01/rdf-schema#label> "Measurement - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129284003> <http://www.w3.org/2000/01/rdf-schema#label> "Surgical action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129303008> <http://www.w3.org/2000/01/rdf-schema#label> "Removal - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129304002> <http://www.w3.org/2000/01/rdf-schema#label> "Excision - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129306000> <http://www.w3.org/2000/01/rdf-schema#label> "Surgical removal - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129314006> <http://www.w3.org/2000/01/rdf-schema#label> "Biopsy - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129325002> <http://www.w3.org/2000/01/rdf-schema#label> "Introduction - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129425003> <http://www.w3.org/2000/01/rdf-schema#label> "Application - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129428001> <http://www.w3.org/2000/01/rdf-schema#label> "Preventive - procedure intent (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129433002> <http://www.w3.org/2000/01/rdf-schema#label> "Inspection - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/129445006> <http://www.w3.org/2000/01/rdf-schema#label> "Administration - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1331947007> <http://www.w3.org/2000/01/rdf-schema#label> "Mammographic imaging - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/138875005> <http://www.w3.org/2000/01/rdf-schema#label> "SNOMED CT Concept (SNOMED RT+CTV3)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14242009> <http://www.w3.org/2000/01/rdf-schema#label> "Tympanic mucosa structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14318007> <http://www.w3.org/2000/01/rdf-schema#label> "Electroencephalographic procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14734007> <http://www.w3.org/2000/01/rdf-schema#label> "Administrative procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14742008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of large intestine (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15081005> <http://www.w3.org/2000/01/rdf-schema#label> "Pulmonary rehabilitation (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1571000087109> <http://www.w3.org/2000/01/rdf-schema#label> "Ultrasonography of bilateral breasts (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15886004> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for malignant neoplastic disease (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/161615003> <http://www.w3.org/2000/01/rdf-schema#label> "History of surgery (situation)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/171231001> <http://www.w3.org/2000/01/rdf-schema#label> "Asthma screening (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/182777000> <http://www.w3.org/2000/01/rdf-schema#label> "Monitoring of patient (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/184216000> <http://www.w3.org/2000/01/rdf-schema#label> "Patient record type (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185345009> <http://www.w3.org/2000/01/rdf-schema#label> "Encounter for symptom (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185347001> <http://www.w3.org/2000/01/rdf-schema#label> "Encounter for problem (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185349003> <http://www.w3.org/2000/01/rdf-schema#label> "Encounter for check up (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/195967001> <http://www.w3.org/2000/01/rdf-schema#label> "Asthma (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/20135006> <http://www.w3.org/2000/01/rdf-schema#label> "Screening procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/20139000> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of respiratory system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/21483005> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of central nervous system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225130001> <http://www.w3.org/2000/01/rdf-schema#label> "Application of moisturizer to skin (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225132009> <http://www.w3.org/2000/01/rdf-schema#label> "Application of topical agent to skin (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225351009> <http://www.w3.org/2000/01/rdf-schema#label> "Care provision regime (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225355000> <http://www.w3.org/2000/01/rdf-schema#label> "Care of patient states (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225360001> <http://www.w3.org/2000/01/rdf-schema#label> "Skin care (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225365006> <http://www.w3.org/2000/01/rdf-schema#label> "Care regime (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229064008> <http://www.w3.org/2000/01/rdf-schema#label> "Movement therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229065009> <http://www.w3.org/2000/01/rdf-schema#label> "Exercise therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229298005> <http://www.w3.org/2000/01/rdf-schema#label> "Breathing control (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/22943007> <http://www.w3.org/2000/01/rdf-schema#label> "Trunk structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/233678006> <http://www.w3.org/2000/01/rdf-schema#label> "Childhood asthma (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/23426006> <http://www.w3.org/2000/01/rdf-schema#label> "Measurement of respiratory function (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/239516002> <http://www.w3.org/2000/01/rdf-schema#label> "Monitoring procedure (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24079001> <http://www.w3.org/2000/01/rdf-schema#label> "Atopic dermatitis (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24099007> <http://www.w3.org/2000/01/rdf-schema#label> "Oxygen (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243120004> <http://www.w3.org/2000/01/rdf-schema#label> "Regimes and therapies (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243132000> <http://www.w3.org/2000/01/rdf-schema#label> "Inhaled drug administration (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243796009> <http://www.w3.org/2000/01/rdf-schema#label> "Situation with explicit context (situation)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243951005> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of subdivision of inferior mediastinum (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/245424001> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of region of large intestine (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/246090004> <http://www.w3.org/2000/01/rdf-schema#label> "Associated finding (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/246093002> <http://www.w3.org/2000/01/rdf-schema#label> "Component (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24623002> <http://www.w3.org/2000/01/rdf-schema#label> "Screening mammography (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/246454002> <http://www.w3.org/2000/01/rdf-schema#label> "Occurrence (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/25087005> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of nervous system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/251007> <http://www.w3.org/2000/01/rdf-schema#label> "Pectoral region structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/25342003> <http://www.w3.org/2000/01/rdf-schema#label> "Middle ear structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/254837009> <http://www.w3.org/2000/01/rdf-schema#label> "Malignant neoplasm of breast (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/255227004> <http://www.w3.org/2000/01/rdf-schema#label> "Recurrent (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/255398004> <http://www.w3.org/2000/01/rdf-schema#label> "Childhood (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/256906008> <http://www.w3.org/2000/01/rdf-schema#label> "Blood material (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/257915005> <http://www.w3.org/2000/01/rdf-schema#label> "Sampling - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/258224005> <http://www.w3.org/2000/01/rdf-schema#label> "Stage 3 (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/258228008> <http://www.w3.org/2000/01/rdf-schema#label> "Stage 4 (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260245000> <http://www.w3.org/2000/01/rdf-schema#label> "Finding value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260686004> <http://www.w3.org/2000/01/rdf-schema#label> "Method (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260769002> <http://www.w3.org/2000/01/rdf-schema#label> "Material (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260787004> <http://www.w3.org/2000/01/rdf-schema#label> "Physical object (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/261612004> <http://www.w3.org/2000/01/rdf-schema#label> "Stages (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/262202000> <http://www.w3.org/2000/01/rdf-schema#label> "Therapeutic intent (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/263502005> <http://www.w3.org/2000/01/rdf-schema#label> "Clinical course (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/268511007> <http://www.w3.org/2000/01/rdf-schema#label> "Respiratory disease monitoring (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/268547008> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for malignant neoplasm of breast (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/270913004> <http://www.w3.org/2000/01/rdf-schema#label> "Neuroelectrophysiology test (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272099008> <http://www.w3.org/2000/01/rdf-schema#label> "Descriptor (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272103003> <http://www.w3.org/2000/01/rdf-schema#label> "Time patterns (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272181003> <http://www.w3.org/2000/01/rdf-schema#label> "Clinical equipment and/or device (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272396007> <http://www.w3.org/2000/01/rdf-schema#label> "Ranked categories (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/274031008> <http://www.w3.org/2000/01/rdf-schema#label> "Rectal polypectomy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/275908000> <http://www.w3.org/2000/01/rdf-schema#label> "Asthma monitoring (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/275978004> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for malignant neoplasm of colon (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/276239002> <http://www.w3.org/2000/01/rdf-schema#label> "Therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/277302009> <http://www.w3.org/2000/01/rdf-schema#label> "Natures (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/277367001> <http://www.w3.org/2000/01/rdf-schema#label> "Nature of procedure values (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/278110001> <http://www.w3.org/2000/01/rdf-schema#label> "Radiographic imaging - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/278292003> <http://www.w3.org/2000/01/rdf-schema#label> "Ultrasound imaging - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/27832009> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of thoracic viscus (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/280432007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of region of mediastinum (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281088000> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of anus and/or rectum (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281233007> <http://www.w3.org/2000/01/rdf-schema#label> "Cardiovascular structure of trunk (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281467004> <http://www.w3.org/2000/01/rdf-schema#label> "Intrathoracic cardiovascular structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281501002> <http://www.w3.org/2000/01/rdf-schema#label> "Intra-abdominal digestive structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281586009> <http://www.w3.org/2000/01/rdf-schema#label> "Special atomic mapping values (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/281827007> <http://www.w3.org/2000/01/rdf-schema#label> "Regional cardiovascular structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/282032007> <http://www.w3.org/2000/01/rdf-schema#label> "Periods of life (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/282260003> <http://www.w3.org/2000/01/rdf-schema#label> "Activity of daily living procedures and interventions (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/284009009> <http://www.w3.org/2000/01/rdf-schema#label> "Route of administration value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/288524001> <http://www.w3.org/2000/01/rdf-schema#label> "Courses (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/288529006> <http://www.w3.org/2000/01/rdf-schema#label> "Context values (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/288532009> <http://www.w3.org/2000/01/rdf-schema#label> "Context values for actions (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/2969000> <http://www.w3.org/2000/01/rdf-schema#label> "Anatomical space structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/297279009> <http://www.w3.org/2000/01/rdf-schema#label> "Steroid therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/298116000> <http://www.w3.org/2000/01/rdf-schema#label> "Application of substance (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/30217000> <http://www.w3.org/2000/01/rdf-schema#label> "Proliferation (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/302193003> <http://www.w3.org/2000/01/rdf-schema#label> "Actions by modality (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/302199004> <http://www.w3.org/2000/01/rdf-schema#label> "Examination - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/302204005> <http://www.w3.org/2000/01/rdf-schema#label> "Ultrasound - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/303102005> <http://www.w3.org/2000/01/rdf-schema#label> "Special disorder atoms (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/303607000> <http://www.w3.org/2000/01/rdf-schema#label> "Biomedical equipment (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/303626008> <http://www.w3.org/2000/01/rdf-schema#label> "Gastrointestinal device (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305056002> <http://www.w3.org/2000/01/rdf-schema#label> "Admission procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305335007> <http://www.w3.org/2000/01/rdf-schema#label> "Admission to establishment (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305349003> <http://www.w3.org/2000/01/rdf-schema#label> "Admission to department (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/306687008> <http://www.w3.org/2000/01/rdf-schema#label> "Lower bowel structures (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/307142001> <http://www.w3.org/2000/01/rdf-schema#label> "Temporal periods (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/307851007> <http://www.w3.org/2000/01/rdf-schema#label> "Record type (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/308335008> <http://www.w3.org/2000/01/rdf-schema#label> "Patient encounter procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/308489006> <http://www.w3.org/2000/01/rdf-schema#label> "Pathological process (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/310787001> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of lung and/or mediastinum (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/31094006> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of lobe of lung (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312413002> <http://www.w3.org/2000/01/rdf-schema#label> "Substance categorized by structure (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312415009> <http://www.w3.org/2000/01/rdf-schema#label> "Chemical categorized by structure (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312851005> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for disorder (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/313287004> <http://www.w3.org/2000/01/rdf-schema#label> "Seizure related finding (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/321667001> <http://www.w3.org/2000/01/rdf-schema#label> "Respiratory tract structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/32457005> <http://www.w3.org/2000/01/rdf-schema#label> "Body fluid (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/32485007> <http://www.w3.org/2000/01/rdf-schema#label> "Hospital admission (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/32655009> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of mammary region (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/33463005> <http://www.w3.org/2000/01/rdf-schema#label> "Liquid substance (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34201000> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of soft tissue of head and/or neck (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34402009> <http://www.w3.org/2000/01/rdf-schema#label> "Rectum structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34431008> <http://www.w3.org/2000/01/rdf-schema#label> "Physiotherapy of chest (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/360037004> <http://www.w3.org/2000/01/rdf-schema#label> "Imaging - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/360152008> <http://www.w3.org/2000/01/rdf-schema#label> "Monitoring - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/360156006> <http://www.w3.org/2000/01/rdf-schema#label> "Screening - procedure intent (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/362937008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of viscus (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/362981000> <http://www.w3.org/2000/01/rdf-schema#label> "Qualifier value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363346000> <http://www.w3.org/2000/01/rdf-schema#label> "Malignant neoplastic disease (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363406005> <http://www.w3.org/2000/01/rdf-schema#label> "Malignant neoplasm of colon (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363589002> <http://www.w3.org/2000/01/rdf-schema#label> "Associated procedure (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363675004> <http://www.w3.org/2000/01/rdf-schema#label> "Intents (nature of procedure values) (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363698007> <http://www.w3.org/2000/01/rdf-schema#label> "Finding site (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363700003> <http://www.w3.org/2000/01/rdf-schema#label> "Direct morphology (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363701004> <http://www.w3.org/2000/01/rdf-schema#label> "Direct substance (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363702006> <http://www.w3.org/2000/01/rdf-schema#label> "Has focus (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363703001> <http://www.w3.org/2000/01/rdf-schema#label> "Has intent (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/363704007> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure site (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/36692007> <http://www.w3.org/2000/01/rdf-schema#label> "Known (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/36850000> <http://www.w3.org/2000/01/rdf-schema#label> "Retention (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/370135005> <http://www.w3.org/2000/01/rdf-schema#label> "Pathological process (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/372198002> <http://www.w3.org/2000/01/rdf-schema#label> "Lower gastrointestinal tract part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/372221008> <http://www.w3.org/2000/01/rdf-schema#label> "Part of lobe of lung (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/37270008> <http://www.w3.org/2000/01/rdf-schema#label> "Endoscope, device (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/37782003> <http://www.w3.org/2000/01/rdf-schema#label> "Damage (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/384758001> <http://www.w3.org/2000/01/rdf-schema#label> "Self-care interventions (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385383008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of ear, nose, and/or throat (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385656004> <http://www.w3.org/2000/01/rdf-schema#label> "Ended (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385658003> <http://www.w3.org/2000/01/rdf-schema#label> "Done (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385989002> <http://www.w3.org/2000/01/rdf-schema#label> "Substance use therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/386053000> <http://www.w3.org/2000/01/rdf-schema#label> "Evaluation procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/387713003> <http://www.w3.org/2000/01/rdf-schema#label> "Surgical procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/38866009> <http://www.w3.org/2000/01/rdf-schema#label> "Body part structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/389079005> <http://www.w3.org/2000/01/rdf-schema#label> "Brain and spinal cord structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/395142003> <http://www.w3.org/2000/01/rdf-schema#label> "Allergy screening test (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39607008> <http://www.w3.org/2000/01/rdf-schema#label> "Lung structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/396328009> <http://www.w3.org/2000/01/rdf-schema#label> "Integumentary system part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/399210005> <http://www.w3.org/2000/01/rdf-schema#label> "Neurological investigation (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/39937001> <http://www.w3.org/2000/01/rdf-schema#label> "Skin structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/400141005> <http://www.w3.org/2000/01/rdf-schema#label> "Lower respiratory system structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/400177003> <http://www.w3.org/2000/01/rdf-schema#label> "Neoplasm and/or hamartoma (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/400199006> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of skin and/or surface epithelium (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/40275004> <http://www.w3.org/2000/01/rdf-schema#label> "Contact dermatitis (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/404684003> <http://www.w3.org/2000/01/rdf-schema#label> "Clinical finding (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/405813007> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure site - Direct (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/405814001> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure site - Indirect (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/405815000> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure device (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/405816004> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure morphology (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/406121007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of subregion of head (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/406162001> <http://www.w3.org/2000/01/rdf-schema#label> "Asthma management (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/40768004> <http://www.w3.org/2000/01/rdf-schema#label> "Left thorax structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/408729009> <http://www.w3.org/2000/01/rdf-schema#label> "Finding context (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/408730004> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure context (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/408731000> <http://www.w3.org/2000/01/rdf-schema#label> "Temporal context (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/408732007> <http://www.w3.org/2000/01/rdf-schema#label> "Subject relationship context (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409023009> <http://www.w3.org/2000/01/rdf-schema#label> "Professional / ancillary services care (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409073007> <http://www.w3.org/2000/01/rdf-schema#label> "Education (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409708007> <http://www.w3.org/2000/01/rdf-schema#label> "Heart and/or pericardium structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409774005> <http://www.w3.org/2000/01/rdf-schema#label> "Inflammatory morphology (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410510008> <http://www.w3.org/2000/01/rdf-schema#label> "Temporal context value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410511007> <http://www.w3.org/2000/01/rdf-schema#label> "Current or past (actual) (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410513005> <http://www.w3.org/2000/01/rdf-schema#label> "In the past (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410514004> <http://www.w3.org/2000/01/rdf-schema#label> "Finding context value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410515003> <http://www.w3.org/2000/01/rdf-schema#label> "Known present (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410523001> <http://www.w3.org/2000/01/rdf-schema#label> "Post-starting action status (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410604004> <http://www.w3.org/2000/01/rdf-schema#label> "Subject of record (person)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410675002> <http://www.w3.org/2000/01/rdf-schema#label> "Route of administration (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/410942007> <http://www.w3.org/2000/01/rdf-schema#label> "Drug or medicament (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/41175001> <http://www.w3.org/2000/01/rdf-schema#label> "Organic compound (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/41329004> <http://www.w3.org/2000/01/rdf-schema#label> "Polyp (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/413674002> <http://www.w3.org/2000/01/rdf-schema#label> "Body material (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/4147007> <http://www.w3.org/2000/01/rdf-schema#label> "Mass (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/414781009> <http://www.w3.org/2000/01/rdf-schema#label> "Mucous membrane structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416152001> <http://www.w3.org/2000/01/rdf-schema#label> "Neck and/or chest and/or abdomen structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416319003> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of neck and/or chest and/or abdomen and/or pelvis (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416550000> <http://www.w3.org/2000/01/rdf-schema#label> "Chest and/or abdomen structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416608005> <http://www.w3.org/2000/01/rdf-schema#label> "Drug therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416775004> <http://www.w3.org/2000/01/rdf-schema#label> "Chest and/or abdomen and/or pelvis structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416939005> <http://www.w3.org/2000/01/rdf-schema#label> "Proliferative mass (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/417174002> <http://www.w3.org/2000/01/rdf-schema#label> "Polycyclic compound (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/417437006> <http://www.w3.org/2000/01/rdf-schema#label> "Neck and/or chest structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/419358007> <http://www.w3.org/2000/01/rdf-schema#label> "Subject of record or other provider of history (person)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/419656003> <http://www.w3.org/2000/01/rdf-schema#label> "Examination AND/OR history taking - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/419891008> <http://www.w3.org/2000/01/rdf-schema#label> "Record artifact (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/420134006> <http://www.w3.org/2000/01/rdf-schema#label> "Propensity to adverse reaction (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/420473002> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of subregion of trunk (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/422614002> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of half of thorax lateral to midsagittal plane (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/424124008> <http://www.w3.org/2000/01/rdf-schema#label> "Sudden onset AND/OR short duration (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/424226004> <http://www.w3.org/2000/01/rdf-schema#label> "Using device (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/424589009> <http://www.w3.org/2000/01/rdf-schema#label> "Substance use treatment: cessation (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/425689005> <http://www.w3.org/2000/01/rdf-schema#label> "Education - action (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/426990007> <http://www.w3.org/2000/01/rdf-schema#label> "Home oxygen therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/428251008> <http://www.w3.org/2000/01/rdf-schema#label> "History of appendectomy (situation)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/43116000> <http://www.w3.org/2000/01/rdf-schema#label> "Eczema (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/441742003> <http://www.w3.org/2000/01/rdf-schema#label> "Evaluation finding (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/441900009> <http://www.w3.org/2000/01/rdf-schema#label> "Chemical (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/442083009> <http://www.w3.org/2000/01/rdf-schema#label> "Anatomical or acquired body structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/447081004> <http://www.w3.org/2000/01/rdf-schema#label> "Lower respiratory tract route (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/447694001> <http://www.w3.org/2000/01/rdf-schema#label> "Respiratory tract route (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/450717007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of auriculotemporal region (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/472963003> <http://www.w3.org/2000/01/rdf-schema#label> "Hypersensitivity process (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/472964009> <http://www.w3.org/2000/01/rdf-schema#label> "Allergic process (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47429007> <http://www.w3.org/2000/01/rdf-schema#label> "Associated with (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47693006> <http://www.w3.org/2000/01/rdf-schema#label> "Rupture of appendix (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47708004> <http://www.w3.org/2000/01/rdf-schema#label> "Genetic predisposition (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/48075008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of integumentary system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/48176007> <http://www.w3.org/2000/01/rdf-schema#label> "Social context (social concept)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/49062001> <http://www.w3.org/2000/01/rdf-schema#label> "Device (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/49158009> <http://www.w3.org/2000/01/rdf-schema#label> "Emphysema (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/49596003> <http://www.w3.org/2000/01/rdf-schema#label> "Digestive organ structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/49755003> <http://www.w3.org/2000/01/rdf-schema#label> "Morphologically abnormal structure (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/50849002> <http://www.w3.org/2000/01/rdf-schema#label> "Emergency room admission (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51185008> <http://www.w3.org/2000/01/rdf-schema#label> "Thoracic structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51289009> <http://www.w3.org/2000/01/rdf-schema#label> "Digestive tract structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51872008> <http://www.w3.org/2000/01/rdf-schema#label> "Right thorax structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/51998003> <http://www.w3.org/2000/01/rdf-schema#label> "Therapeutic exercise (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/52052004> <http://www.w3.org/2000/01/rdf-schema#label> "Rehabilitation therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/52530000> <http://www.w3.org/2000/01/rdf-schema#label> "Body region structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/52988006> <http://www.w3.org/2000/01/rdf-schema#label> "Lesion (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/53950000> <http://www.w3.org/2000/01/rdf-schema#label> "Respiratory therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/54550000> <http://www.w3.org/2000/01/rdf-schema#label> "Electroencephalogram (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/55214000> <http://www.w3.org/2000/01/rdf-schema#label> "Bronchiole structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/56251003> <http://www.w3.org/2000/01/rdf-schema#label> "Nebulizer therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/56265001> <http://www.w3.org/2000/01/rdf-schema#label> "Heart disease (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/5668004> <http://www.w3.org/2000/01/rdf-schema#label> "Lower gastrointestinal tract structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57485005> <http://www.w3.org/2000/01/rdf-schema#label> "Oxygen therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57645008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of special senses organ system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57697001> <http://www.w3.org/2000/01/rdf-schema#label> "Growth alteration (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57795002> <http://www.w3.org/2000/01/rdf-schema#label> "Chemical element (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/58332002> <http://www.w3.org/2000/01/rdf-schema#label> "Allergy education (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/59614000> <http://www.w3.org/2000/01/rdf-schema#label> "Occult blood detected in feces (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/6064005> <http://www.w3.org/2000/01/rdf-schema#label> "Topical route (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/609328004> <http://www.w3.org/2000/01/rdf-schema#label> "Allergic disposition (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/609617007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of pelvic segment of trunk (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/61942001> <http://www.w3.org/2000/01/rdf-schema#label> "Auricular region structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/63337009> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of abdominopelvic segment of trunk (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/63653004> <http://www.w3.org/2000/01/rdf-schema#label> "Biomedical device (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/64299003> <http://www.w3.org/2000/01/rdf-schema#label> "Relaxation training therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/64572001> <http://www.w3.org/2000/01/rdf-schema#label> "Disease (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/65363002> <http://www.w3.org/2000/01/rdf-schema#label> "Otitis media (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/66754008> <http://www.w3.org/2000/01/rdf-schema#label> "Appendix structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/67734004> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of thoracic segment of trunk (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/68496003> <http://www.w3.org/2000/01/rdf-schema#label> "Polyp of colon (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/69536005> <http://www.w3.org/2000/01/rdf-schema#label> "Head structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/69548008> <http://www.w3.org/2000/01/rdf-schema#label> "Lower body part structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/69608005> <http://www.w3.org/2000/01/rdf-schema#label> "Middle mediastinum structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699589007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of anatomical cluster (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699590003> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of anatomical compartment (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699593001> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of thoracic cavity and/or content (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699594007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of pulmopleural compartment (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699728000> <http://www.w3.org/2000/01/rdf-schema#label> "Asthma self management (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/70104002> <http://www.w3.org/2000/01/rdf-schema#label> "Upper body part structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/703763000> <http://www.w3.org/2000/01/rdf-schema#label> "Precondition value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/705509004> <http://www.w3.org/2000/01/rdf-schema#label> "Gastrointestinal endoscope (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/707861009> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of skin and/or skin-associated mucous membrane (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/707862002> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of skin and/or mucous membrane (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/708041002> <http://www.w3.org/2000/01/rdf-schema#label> "Mechanical lesion (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/708409001> <http://www.w3.org/2000/01/rdf-schema#label> "Home nebulizer therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/708528005> <http://www.w3.org/2000/01/rdf-schema#label> "Narrowing (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/709519000> <http://www.w3.org/2000/01/rdf-schema#label> "Digestive tract part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710081004> <http://www.w3.org/2000/01/rdf-schema#label> "Smoking cessation therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710818004> <http://www.w3.org/2000/01/rdf-schema#label> "Inhaled steroid therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/711282006> <http://www.w3.org/2000/01/rdf-schema#label> "Skin condition care (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/713197008> <http://www.w3.org/2000/01/rdf-schema#label> "Recurrent rectal polyp (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/71388002> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/714323000> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of organ in respiratory system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/714488006> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of subdivision of organ system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/71854001> <http://www.w3.org/2000/01/rdf-schema#label> "Colon structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/719722006> <http://www.w3.org/2000/01/rdf-schema#label> "Has realization (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/719982003> <http://www.w3.org/2000/01/rdf-schema#label> "Process (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/72410000> <http://www.w3.org/2000/01/rdf-schema#label> "Mediastinal structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/72674008> <http://www.w3.org/2000/01/rdf-schema#label> "Bronchopulmonary segment structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73056007> <http://www.w3.org/2000/01/rdf-schema#label> "Right breast structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/734163000> <http://www.w3.org/2000/01/rdf-schema#label> "Care plan (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/736283006> <http://www.w3.org/2000/01/rdf-schema#label> "Chronic obstructive pulmonary disease clinical management plan (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/737427001> <http://www.w3.org/2000/01/rdf-schema#label> "Clinical management plan (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73761001> <http://www.w3.org/2000/01/rdf-schema#label> "Colonoscopy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/74400008> <http://www.w3.org/2000/01/rdf-schema#label> "Appendicitis (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/74947009> <http://www.w3.org/2000/01/rdf-schema#label> "Gaseous substance (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76164006> <http://www.w3.org/2000/01/rdf-schema#label> "Biopsy of colon (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/762705008> <http://www.w3.org/2000/01/rdf-schema#label> "Concept model object attribute (attribute)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76555007> <http://www.w3.org/2000/01/rdf-schema#label> "Disruption (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/767023003> <http://www.w3.org/2000/01/rdf-schema#label> "Period of life beginning after birth and ending before death (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76752008> <http://www.w3.org/2000/01/rdf-schema#label> "Breast structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/767844004> <http://www.w3.org/2000/01/rdf-schema#label> "Organic cyclic compound (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/769247005> <http://www.w3.org/2000/01/rdf-schema#label> "Abnormal immune process (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/769258001> <http://www.w3.org/2000/01/rdf-schema#label> "Contact hypersensitivity process (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/774007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of head and/or neck (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/786857006> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of intestine and/or mesentery (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/79764004> <http://www.w3.org/2000/01/rdf-schema#label> "Excision of lesion of rectum (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80146002> <http://www.w3.org/2000/01/rdf-schema#label> "Excision of appendix (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80248007> <http://www.w3.org/2000/01/rdf-schema#label> "Left breast structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80266002> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of true pelvis (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80891009> <http://www.w3.org/2000/01/rdf-schema#label> "Heart structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/816092008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of pelvic cross-sectional segment of trunk (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/816094009> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of thoracic cross-sectional segment of trunk (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818982008> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of abdominopelvic cross-sectional segment of trunk (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818983003> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of abdominopelvic cavity and/or content of abdominopelvic cavity and/or anterior abdominal wall (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818986006> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of abdominopelvic cavity and/or content (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/818993005> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of organ within abdominopelvic cavity (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/82094008> <http://www.w3.org/2000/01/rdf-schema#label> "Lower respiratory tract structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/826984001> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of cavity and/or content of true pelvis (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/83033005> <http://www.w3.org/2000/01/rdf-schema#label> "Fecal analysis (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/84635008> <http://www.w3.org/2000/01/rdf-schema#label> "Disease process or condition education (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/85756007> <http://www.w3.org/2000/01/rdf-schema#label> "Body tissue structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86013001> <http://www.w3.org/2000/01/rdf-schema#label> "Periodic reevaluation and management of healthy individual (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86273004> <http://www.w3.org/2000/01/rdf-schema#label> "Biopsy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86762007> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of digestive system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87241003> <http://www.w3.org/2000/01/rdf-schema#label> "Gas retention (morphologic abnormality)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87433001> <http://www.w3.org/2000/01/rdf-schema#label> "Pulmonary emphysema (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87612001> <http://www.w3.org/2000/01/rdf-schema#label> "Blood (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87784001> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of soft tissue (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/89187006> <http://www.w3.org/2000/01/rdf-schema#label> "Airway structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/90412006> <http://www.w3.org/2000/01/rdf-schema#label> "Colonoscope, device (physical object)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/90734009> <http://www.w3.org/2000/01/rdf-schema#label> "Chronic (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91159003> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of auditory system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91175000> <http://www.w3.org/2000/01/rdf-schema#label> "Seizure (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91251008> <http://www.w3.org/2000/01/rdf-schema#label> "Physical therapy procedure (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91689009> <http://www.w3.org/2000/01/rdf-schema#label> "Body system structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91690000> <http://www.w3.org/2000/01/rdf-schema#label> "Entire subdivision of organ system (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91717005> <http://www.w3.org/2000/01/rdf-schema#label> "Organ part (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91720002> <http://www.w3.org/2000/01/rdf-schema#label> "Body substance (substance)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91723000> <http://www.w3.org/2000/01/rdf-schema#label> "Anatomical structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91724006> <http://www.w3.org/2000/01/rdf-schema#label> "Tracheobronchial structure (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91829005> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of body cavity and/or content (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91830000> <http://www.w3.org/2000/01/rdf-schema#label> "Structure of body conduit (body structure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/95281009> <http://www.w3.org/2000/01/rdf-schema#label> "Sudden cardiac death (disorder)" <http://example.org/SnomedOntology> .

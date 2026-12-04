@@ -1,0 +1,242 @@
+<http://snomed.info/id/102957003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/404684003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/102957003> <http://www.w3.org/2000/01/rdf-schema#label> "Neurological finding (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/104435004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/83033005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/104435004> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for occult blood in feces (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/108224003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/108224003> <http://www.w3.org/2000/01/rdf-schema#label> "Preventive patient evaluation (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118679007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/118679007> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure on central nervous system (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222584008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/260245000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222584008> <http://www.w3.org/2000/01/rdf-schema#label> "American Joint Committee on Cancer allowable value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222592004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222584008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222592004> <http://www.w3.org/2000/01/rdf-schema#label> "American Joint Committee on Cancer clinical stage group allowable value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222593009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222584008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222593009> <http://www.w3.org/2000/01/rdf-schema#label> "American Joint Committee on Cancer pathological stage group allowable value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222805004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222592004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222805004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/1222593009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1222805004> <http://www.w3.org/2000/01/rdf-schema#label> "American Joint Committee on Cancer stage IIIB (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122548005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/86273004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122548005> <http://www.w3.org/2000/01/rdf-schema#label> "Biopsy of breast (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122869004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/386053000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/122869004> <http://www.w3.org/2000/01/rdf-schema#label> "Measurement procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127783003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/23426006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/127783003> <http://www.w3.org/2000/01/rdf-schema#label> "Spirometry (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128613002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128613002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91175000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/128613002> <http://www.w3.org/2000/01/rdf-schema#label> "Seizure disorder (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12895002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/34431008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/12895002> <http://www.w3.org/2000/01/rdf-schema#label> "Physiotherapeutic breathing exercise (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1290882004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243796009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1290882004> <http://www.w3.org/2000/01/rdf-schema#label> "History of seizure (situation)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/138875005> <http://www.w3.org/2000/01/rdf-schema#label> "SNOMED CT Concept (SNOMED RT+CTV3)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14318007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/118679007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14318007> <http://www.w3.org/2000/01/rdf-schema#label> "Electroencephalographic procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14734007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/14734007> <http://www.w3.org/2000/01/rdf-schema#label> "Administrative procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15081005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/52052004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15081005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91251008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15081005> <http://www.w3.org/2000/01/rdf-schema#label> "Pulmonary rehabilitation (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1571000087109> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/1571000087109> <http://www.w3.org/2000/01/rdf-schema#label> "Ultrasonography of bilateral breasts (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15886004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/15886004> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for malignant neoplastic disease (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/161615003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243796009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/161615003> <http://www.w3.org/2000/01/rdf-schema#label> "History of surgery (situation)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/171231001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/312851005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/171231001> <http://www.w3.org/2000/01/rdf-schema#label> "Asthma screening (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/184216000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/307851007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/184216000> <http://www.w3.org/2000/01/rdf-schema#label> "Patient record type (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185345009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/308335008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185345009> <http://www.w3.org/2000/01/rdf-schema#label> "Encounter for symptom (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185347001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/308335008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185347001> <http://www.w3.org/2000/01/rdf-schema#label> "Encounter for problem (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185349003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/308335008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/185349003> <http://www.w3.org/2000/01/rdf-schema#label> "Encounter for check up (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/195967001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/195967001> <http://www.w3.org/2000/01/rdf-schema#label> "Asthma (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/20135006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/20135006> <http://www.w3.org/2000/01/rdf-schema#label> "Screening procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225130001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225132009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225130001> <http://www.w3.org/2000/01/rdf-schema#label> "Application of moisturizer to skin (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225132009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225132009> <http://www.w3.org/2000/01/rdf-schema#label> "Application of topical agent to skin (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225351009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225365006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225351009> <http://www.w3.org/2000/01/rdf-schema#label> "Care provision regime (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225355000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225365006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225355000> <http://www.w3.org/2000/01/rdf-schema#label> "Care of patient states (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225360001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225365006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225360001> <http://www.w3.org/2000/01/rdf-schema#label> "Skin care (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225365006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243120004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/225365006> <http://www.w3.org/2000/01/rdf-schema#label> "Care regime (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229064008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91251008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229064008> <http://www.w3.org/2000/01/rdf-schema#label> "Movement therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229065009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/229064008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229065009> <http://www.w3.org/2000/01/rdf-schema#label> "Exercise therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229298005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/12895002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/229298005> <http://www.w3.org/2000/01/rdf-schema#label> "Breathing control (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/233678006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/195967001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/233678006> <http://www.w3.org/2000/01/rdf-schema#label> "Childhood asthma (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/23426006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/122869004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/23426006> <http://www.w3.org/2000/01/rdf-schema#label> "Measurement of respiratory function (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24079001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/43116000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24079001> <http://www.w3.org/2000/01/rdf-schema#label> "Atopic dermatitis (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243120004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243120004> <http://www.w3.org/2000/01/rdf-schema#label> "Regimes and therapies (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243132000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243132000> <http://www.w3.org/2000/01/rdf-schema#label> "Inhaled drug administration (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243796009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/243796009> <http://www.w3.org/2000/01/rdf-schema#label> "Situation with explicit context (situation)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24623002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/24623002> <http://www.w3.org/2000/01/rdf-schema#label> "Screening mammography (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/254837009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/254837009> <http://www.w3.org/2000/01/rdf-schema#label> "Malignant neoplasm of breast (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/258224005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/261612004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/258224005> <http://www.w3.org/2000/01/rdf-schema#label> "Stage 3 (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/258228008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/261612004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/258228008> <http://www.w3.org/2000/01/rdf-schema#label> "Stage 4 (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260245000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/260245000> <http://www.w3.org/2000/01/rdf-schema#label> "Finding value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/261612004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/272396007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/261612004> <http://www.w3.org/2000/01/rdf-schema#label> "Stages (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/268547008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/312851005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/268547008> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for malignant neoplasm of breast (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/270913004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/399210005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/270913004> <http://www.w3.org/2000/01/rdf-schema#label> "Neuroelectrophysiology test (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272396007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/362981000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/272396007> <http://www.w3.org/2000/01/rdf-schema#label> "Ranked categories (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/274031008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/79764004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/274031008> <http://www.w3.org/2000/01/rdf-schema#label> "Rectal polypectomy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/275978004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/15886004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/275978004> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for malignant neoplasm of colon (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/276239002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243120004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/276239002> <http://www.w3.org/2000/01/rdf-schema#label> "Therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/282260003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/282260003> <http://www.w3.org/2000/01/rdf-schema#label> "Activity of daily living procedures and interventions (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/297279009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/416608005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/297279009> <http://www.w3.org/2000/01/rdf-schema#label> "Steroid therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305056002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/14734007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305056002> <http://www.w3.org/2000/01/rdf-schema#label> "Admission procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305335007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/305056002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305335007> <http://www.w3.org/2000/01/rdf-schema#label> "Admission to establishment (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305349003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/305335007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/305349003> <http://www.w3.org/2000/01/rdf-schema#label> "Admission to department (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/307851007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/419891008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/307851007> <http://www.w3.org/2000/01/rdf-schema#label> "Record type (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/308335008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/308335008> <http://www.w3.org/2000/01/rdf-schema#label> "Patient encounter procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312851005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/20135006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/312851005> <http://www.w3.org/2000/01/rdf-schema#label> "Screening for disorder (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/313287004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/102957003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/313287004> <http://www.w3.org/2000/01/rdf-schema#label> "Seizure related finding (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34431008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/53950000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34431008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/91251008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/34431008> <http://www.w3.org/2000/01/rdf-schema#label> "Physiotherapy of chest (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/362981000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/362981000> <http://www.w3.org/2000/01/rdf-schema#label> "Qualifier value (qualifier value)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/384758001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/282260003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/384758001> <http://www.w3.org/2000/01/rdf-schema#label> "Self-care interventions (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385989002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/276239002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/385989002> <http://www.w3.org/2000/01/rdf-schema#label> "Substance use therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/386053000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/386053000> <http://www.w3.org/2000/01/rdf-schema#label> "Evaluation procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/395142003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/386053000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/395142003> <http://www.w3.org/2000/01/rdf-schema#label> "Allergy screening test (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/399210005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/399210005> <http://www.w3.org/2000/01/rdf-schema#label> "Neurological investigation (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/40275004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/40275004> <http://www.w3.org/2000/01/rdf-schema#label> "Contact dermatitis (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/404684003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/404684003> <http://www.w3.org/2000/01/rdf-schema#label> "Clinical finding (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/406162001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225355000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/406162001> <http://www.w3.org/2000/01/rdf-schema#label> "Asthma management (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409023009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225351009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409023009> <http://www.w3.org/2000/01/rdf-schema#label> "Professional / ancillary services care (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409073007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/409073007> <http://www.w3.org/2000/01/rdf-schema#label> "Education (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416608005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/416608005> <http://www.w3.org/2000/01/rdf-schema#label> "Drug therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/419891008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/419891008> <http://www.w3.org/2000/01/rdf-schema#label> "Record artifact (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/420134006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/404684003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/420134006> <http://www.w3.org/2000/01/rdf-schema#label> "Propensity to adverse reaction (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/424589009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/385989002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/424589009> <http://www.w3.org/2000/01/rdf-schema#label> "Substance use treatment: cessation (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/426990007> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/57485005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/426990007> <http://www.w3.org/2000/01/rdf-schema#label> "Home oxygen therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/428251008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/161615003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/428251008> <http://www.w3.org/2000/01/rdf-schema#label> "History of appendectomy (situation)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/43116000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/43116000> <http://www.w3.org/2000/01/rdf-schema#label> "Eczema (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47693006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/47693006> <http://www.w3.org/2000/01/rdf-schema#label> "Rupture of appendix (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/50849002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/305349003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/50849002> <http://www.w3.org/2000/01/rdf-schema#label> "Emergency room admission (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/52052004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/276239002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/52052004> <http://www.w3.org/2000/01/rdf-schema#label> "Rehabilitation therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/53950000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/53950000> <http://www.w3.org/2000/01/rdf-schema#label> "Respiratory therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/54550000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/14318007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/54550000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/270913004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/54550000> <http://www.w3.org/2000/01/rdf-schema#label> "Electroencephalogram (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/56251003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/243132000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/56251003> <http://www.w3.org/2000/01/rdf-schema#label> "Nebulizer therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/56265001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/56265001> <http://www.w3.org/2000/01/rdf-schema#label> "Heart disease (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57485005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/53950000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/57485005> <http://www.w3.org/2000/01/rdf-schema#label> "Oxygen therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/58332002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/84635008> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/58332002> <http://www.w3.org/2000/01/rdf-schema#label> "Allergy education (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/609328004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/420134006> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/609328004> <http://www.w3.org/2000/01/rdf-schema#label> "Allergic disposition (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/64572001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/404684003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/64572001> <http://www.w3.org/2000/01/rdf-schema#label> "Disease (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/65363002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/65363002> <http://www.w3.org/2000/01/rdf-schema#label> "Otitis media (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/68496003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/68496003> <http://www.w3.org/2000/01/rdf-schema#label> "Polyp of colon (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699728000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/406162001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/699728000> <http://www.w3.org/2000/01/rdf-schema#label> "Asthma self management (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/708409001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/56251003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/708409001> <http://www.w3.org/2000/01/rdf-schema#label> "Home nebulizer therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710081004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/424589009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710081004> <http://www.w3.org/2000/01/rdf-schema#label> "Smoking cessation therapy (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710818004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/297279009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/710818004> <http://www.w3.org/2000/01/rdf-schema#label> "Inhaled steroid therapy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/711282006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/225360001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/711282006> <http://www.w3.org/2000/01/rdf-schema#label> "Skin condition care (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/713197008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/713197008> <http://www.w3.org/2000/01/rdf-schema#label> "Recurrent rectal polyp (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/71388002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/138875005> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/71388002> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/734163000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/184216000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/734163000> <http://www.w3.org/2000/01/rdf-schema#label> "Care plan (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/736283006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/737427001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/736283006> <http://www.w3.org/2000/01/rdf-schema#label> "Chronic obstructive pulmonary disease clinical management plan (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/737427001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/734163000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/737427001> <http://www.w3.org/2000/01/rdf-schema#label> "Clinical management plan (record artifact)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73761001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/73761001> <http://www.w3.org/2000/01/rdf-schema#label> "Colonoscopy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/74400008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/74400008> <http://www.w3.org/2000/01/rdf-schema#label> "Appendicitis (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76164006> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/86273004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/76164006> <http://www.w3.org/2000/01/rdf-schema#label> "Biopsy of colon (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/79764004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/79764004> <http://www.w3.org/2000/01/rdf-schema#label> "Excision of lesion of rectum (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80146002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/80146002> <http://www.w3.org/2000/01/rdf-schema#label> "Excision of appendix (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/83033005> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/386053000> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/83033005> <http://www.w3.org/2000/01/rdf-schema#label> "Fecal analysis (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/84635008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/409073007> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/84635008> <http://www.w3.org/2000/01/rdf-schema#label> "Disease process or condition education (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86013001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/108224003> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86013001> <http://www.w3.org/2000/01/rdf-schema#label> "Periodic reevaluation and management of healthy individual (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86273004> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/71388002> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/86273004> <http://www.w3.org/2000/01/rdf-schema#label> "Biopsy (procedure)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87433001> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/64572001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/87433001> <http://www.w3.org/2000/01/rdf-schema#label> "Pulmonary emphysema (disorder)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91175000> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/313287004> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91175000> <http://www.w3.org/2000/01/rdf-schema#label> "Seizure (finding)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91251008> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/409023009> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/91251008> <http://www.w3.org/2000/01/rdf-schema#label> "Physical therapy procedure (regime/therapy)" <http://example.org/SnomedOntology> .
+<http://snomed.info/id/95281009> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://snomed.info/id/56265001> <http://example.org/SnomedOntology> .
+<http://snomed.info/id/95281009> <http://www.w3.org/2000/01/rdf-schema#label> "Sudden cardiac death (disorder)" <http://example.org/SnomedOntology> .

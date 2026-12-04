@@ -1,0 +1,107 @@
+# 35 formulas por categoria de violacion. Formato: # Qn | categoria | descripcion | satisfechas esperadas en 1000_6_20 (simulador)
+
+# Q1 | 1. Atencion omitida | trastorno pero ningun proc con sitio en la traza | 57
+F x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)") & !F y.("(y)PROP.HasAttribute(y[Snomed], 363704007, 123037004)")
+
+# Q2 | 1. Atencion omitida | trastorno que NUNCA recibe proc en su zona | 69
+F x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" & !X F y.("(x,y)PROP.SiteMatches(x[Snomed], y[Snomed])"))
+
+# Q3 | 1. Atencion omitida | trastorno inflamatorio: proc zona sin biopsia | 12
+F x.("(x)PROP.HasAttribute(x[Snomed], 116676008, 409774005)" & X F y.("(x,y)PROP.SiteMatches(x[Snomed], y[Snomed])")) & !F z.("(z)PROP.HasAttribute(z[Snomed], 260686004, 129314006)")
+
+# Q4 | 1. Atencion omitida | hay cribado y todo trastorno tratado en zona | 64
+F x.("(x)PROP.HasAttribute(x[Snomed], 363703001, 360156006)") & G y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)" -> X F z.("(y,z)PROP.SiteMatches(y[Snomed], z[Snomed])"))
+
+# Q5 | 1. Atencion omitida | proc -> X F encuentro | 883
+G x.("(x)PROP.IsProcedure(x[Snomed])" -> X F y.("(y)PROP.IsSubsumedBy(y[Snomed], 308335008)"))
+
+# Q6 | 2. Precedencia violada | medicacion sin ningun trastorno | 25
+F x.("(x)PROP.IsMedication(x[Snomed])") & !F y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)")
+
+# Q7 | 2. Precedencia violada | trastorno sin encuentro previo | 87
+F x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" & !O y.("(y)PROP.IsSubsumedBy(y[Snomed], 308335008)"))
+
+# Q8 | 2. Precedencia violada | trastorno solo tras un encuentro | 913
+G x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" -> O y.("(y)PROP.IsSubsumedBy(y[Snomed], 308335008)"))
+
+# Q9 | 2. Precedencia violada | plan de cuidados solo tras trastorno | 940
+G x.("(x)PROP.IsCarePlanActivity(x[Snomed])" -> O y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)"))
+
+# Q10 | 2. Precedencia violada | excision y cribado previo | 5
+F x.("(x)PROP.HasAttribute(x[Snomed], 260686004, 129304002)" & O y.("(y)PROP.HasAttribute(y[Snomed], 363703001, 360156006)"))
+
+# Q11 | 3. Orden incorrecto | proc con sitio ANTES del trastorno de su zona | 12
+F x.("(x)PROP.HasAttribute(x[Snomed], 363704007, 123037004)" & X F y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)" & "(y,x)PROP.SiteMatches(y[Snomed], x[Snomed])"))
+
+# Q12 | 3. Orden incorrecto | procedimiento antes de cualquier trastorno | 13
+F x.("(x)PROP.IsProcedure(x[Snomed])" & X F y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)"))
+
+# Q13 | 3. Orden incorrecto | plan de cuidados antes de un encuentro | 7
+F x.("(x)PROP.IsCarePlanActivity(x[Snomed])" & X F y.("(y)PROP.IsSubsumedBy(y[Snomed], 308335008)"))
+
+# Q14 | 3. Orden incorrecto | tras un trastorno, sin plan hasta la medicacion (U) | 910
+G x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" -> X (!y.("(y)PROP.IsCarePlanActivity(y[Snomed])") U z.("(z)PROP.IsMedication(z[Snomed])")))
+
+# Q15 | 3. Orden incorrecto | medicacion: desde el trastorno no hubo encuentro (S) | 975
+G x.("(x)PROP.IsMedication(x[Snomed])" -> (!y.("(y)PROP.IsSubsumedBy(y[Snomed], 308335008)") S z.("(z)PROP.HasAttribute(z[Snomed], 363698007, 123037004)")))
+
+# Q16 | 4. Incoherencia anatomica o semantica | biopsia con trastorno previo misma zona | 2
+F x.("(x)PROP.HasAttribute(x[Snomed], 260686004, 129314006)" & O y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)" & "(y,x)PROP.SiteMatches(y[Snomed], x[Snomed])"))
+
+# Q17 | 4. Incoherencia anatomica o semantica | trastorno -> morfologia -> proc zona | 4
+F x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" & X F y.("(x,y)PROP.AttributeMatch(x[Snomed], 116676008, y[Snomed], 363700003)" & X F z.("(x,z)PROP.SiteMatches(x[Snomed], z[Snomed])")))
+
+# Q18 | 4. Incoherencia anatomica o semantica | trastorno seguido de cribado con ese foco | 6
+F x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" & X F y.("(x,y)PROP.ConceptMatchesAttribute(x[Snomed], y[Snomed], 363702006)"))
+
+# Q19 | 4. Incoherencia anatomica o semantica | dos trastornos distintos misma zona | 2
+F x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" & X F y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)" & !"(x,y)PROP.SameSnomedCode(x[Snomed], y[Snomed])" & "(x,y)PROP.AttributeMatch(x[Snomed], 363698007, y[Snomed], 363698007)"))
+
+# Q20 | 4. Incoherencia anatomica o semantica | procedimiento con sitio sin trastorno previo en su zona | 929
+G x.("(x)PROP.HasAttribute(x[Snomed], 363704007, 123037004)" -> O y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)" & "(y,x)PROP.SiteMatches(y[Snomed], x[Snomed])"))
+
+# Q21 | 5. Redundancia o repeticion | dos encuentros | 53
+F x.("(x)PROP.IsSubsumedBy(x[Snomed], 308335008)" & X F y.("(y)PROP.IsSubsumedBy(y[Snomed], 308335008)"))
+
+# Q22 | 5. Redundancia o repeticion | proc repetido 3 veces mismo codigo | 25
+F x.("(x)PROP.IsProcedure(x[Snomed])" & X F y.("(x,y)PROP.SameSnomedCode(x[Snomed], y[Snomed])" & X F z.("(y,z)PROP.SameSnomedCode(y[Snomed], z[Snomed])")))
+
+# Q23 | 5. Redundancia o repeticion | cribado no se repite | 990
+G x.("(x)PROP.HasAttribute(x[Snomed], 363703001, 360156006)" -> X G y.(!"(y)PROP.HasAttribute(y[Snomed], 363703001, 360156006)"))
+
+# Q24 | 5. Redundancia o repeticion | mismo procedimiento repetido | 48
+F x.("(x)PROP.IsProcedure(x[Snomed])" & X F y.("(x,y)PROP.SameSnomedCode(x[Snomed], y[Snomed])"))
+
+# Q25 | 5. Redundancia o repeticion | mismo procedimiento repetido en menos de 60 s | 41
+F x.("(x)PROP.IsProcedure(x[Snomed])" & X F y.("(x,y)PROP.SameSnomedCode(x[Snomed], y[Snomed])" & "(x,y)(y[Timestamp] - x[Timestamp] < 60)"))
+
+# Q26 | 6. Incumplimiento de plazos | ventanas 60/120 | 10
+F x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" & X F y.("(x,y)PROP.SiteMatches(x[Snomed], y[Snomed])" & "(x,y)(y[Timestamp] - x[Timestamp] < 60)" & X F z.("(z)PROP.IsMedication(z[Snomed])" & "(y,z)(z[Timestamp] - y[Timestamp] < 120)")))
+
+# Q27 | 6. Incumplimiento de plazos | medicacion -> encuentro/control en <60s | 965
+G x.("(x)PROP.IsMedication(x[Snomed])" -> X F y.("(y)PROP.IsSubsumedBy(y[Snomed], 308335008)" & "(x,y)(y[Timestamp] - x[Timestamp] < 60)"))
+
+# Q28 | 6. Incumplimiento de plazos | trastorno -> medicacion en menos de 30 s | 901
+G x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" -> X F y.("(y)PROP.IsMedication(y[Snomed])" & "(x,y)(y[Timestamp] - x[Timestamp] < 30)"))
+
+# Q29 | 6. Incumplimiento de plazos | encuentro -> trastorno en menos de 40 s | 803
+G x.("(x)PROP.IsSubsumedBy(x[Snomed], 308335008)" -> X F y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)" & "(x,y)(y[Timestamp] - x[Timestamp] < 40)"))
+
+# Q30 | 6. Incumplimiento de plazos | trastorno con encuentro previo en menos de 60 s | 913
+G x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" -> O y.("(y)PROP.IsSubsumedBy(y[Snomed], 308335008)" & "(y,x)(x[Timestamp] - y[Timestamp] < 60)"))
+
+# Q31 | 7. Obligacion incompleta | trastorno -> proc zona Y medicacion | 910
+G x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" -> (X F y.("(x,y)PROP.SiteMatches(x[Snomed], y[Snomed])") & X F z.("(z)PROP.IsMedication(z[Snomed])")))
+
+# Q32 | 7. Obligacion incompleta | trastorno -> proc zona O medicacion | 931
+G x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" -> (X F y.("(x,y)PROP.SiteMatches(x[Snomed], y[Snomed])") | X F z.("(z)PROP.IsMedication(z[Snomed])")))
+
+# Q33 | 7. Obligacion incompleta | medicacion: trastorno previo y encuentro posterior | 965
+G x.("(x)PROP.IsMedication(x[Snomed])" -> (O y.("(y)PROP.HasAttribute(y[Snomed], 363698007, 123037004)") & X F z.("(z)PROP.IsSubsumedBy(z[Snomed], 308335008)")))
+
+# Q34 | 7. Obligacion incompleta | G(enc -> X F cribado)| | 818
+G x.("(x)PROP.IsSubsumedBy(x[Snomed], 308335008)" -> (X F y.("(y)PROP.HasAttribute(y[Snomed], 363703001, 360156006)") | X F z.("(z)PROP.HasAttribute(z[Snomed], 363698007, 123037004)")))
+
+# Q35 | 7. Obligacion incompleta | trastorno -> (proc zona & plan)  | 901
+G x.("(x)PROP.HasAttribute(x[Snomed], 363698007, 123037004)" -> X F y.("(x,y)PROP.SiteMatches(x[Snomed], y[Snomed])" & X F z.("(z)PROP.IsCarePlanActivity(z[Snomed])")))
+

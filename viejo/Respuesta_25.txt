@@ -1,0 +1,66 @@
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Syntax error: Unexpected character: #
+Loading time: 0.0662 seconds
+----------------------------------------
+file:      /media/ezpeleta/data_1T/shared/owlreasoner/SynteaSub/log_1000_6_20.mod
+#traces:   1000
+#events:   7768
+#atomics:  222
+att. desc: ['aActivity', 'nTimestamp', 'sActor', 'aActionType', 'sModelReference', 'sSnomed', 'aWorkflow']
+----------------------------------------
+57,943,5.7,5.81
+69,931,6.9,35.17
+25,975,2.5,4.21
+87,913,8.7,4.96
+12,988,1.2,39.33
+913,87,91.3,4.99
+940,60,94.0,4.28
+2,998,0.2,44.27
+5,995,0.5,5.94
+910,90,91.0,36.77
+931,69,93.1,36.76
+965,35,96.5,6.35
+818,182,81.8,7.93
+4,996,0.4,62.02
+6,994,0.6,28.07
+12,988,1.2,38.27
+2,998,0.2,55.64
+64,936,6.4,38.17
+53,947,5.3,3.89
+25,975,2.5,29.49
+990,10,99.0,5.99
+10,990,1.0,44.22
+965,35,96.5,6.29
+883,117,88.3,3.33
+901,99,90.1,37.03
